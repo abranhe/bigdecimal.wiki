@@ -1,5 +1,3 @@
-# Division
-
 > Division between two BigDecimal numbers
 
 ```java
