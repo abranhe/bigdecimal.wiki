@@ -8,4 +8,4 @@
 - [Subtraction](Subtraction)
 - [Multiplication](Multiplication)
 - [Division](Division)
-- [Default Division](default-division)
+- [Default Division](Default-Division)
