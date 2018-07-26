@@ -1,5 +1,3 @@
-# Subtraction
-
 > Add two BigDecimal numbers
 
 ```java
