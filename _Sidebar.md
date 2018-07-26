@@ -1,6 +1,6 @@
 ![logo](https://cdn.abraham.gq/projects/bigdecimal/logo.svg)
 
-# Arithmetic operation in BigDecimal made easier.
+# BigDecimal
 
 ### Operations
 
