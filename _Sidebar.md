@@ -1,4 +1,4 @@
-![logo](https://cdn.abraham.gq/projects/bigdecimal/logo.svg)
+![logo](https://cdn.abranhe.com/projects/bigdecimal/logo.svg)
 
 # BigDecimal
 
